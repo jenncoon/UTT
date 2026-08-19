@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Principles of Financial Accounting – Course Checklist (UT Tyler Fall 2026)</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --brand-violet:    #262D68;
+    --brand-violet-lt: #eceef6;
+    --brand-blue:      #4691CE;
+    --brand-blue-lt:   #deeef9;
+    --brand-green:     #0A713A;
+    --brand-green-lt:  #d6f0e3;
+    --brand-orange-lt: #fff0d6;
+    --brand-yellow-lt: #fafbd6;
+    --brand-gray-lt:   #f0f0f2;
+    --brand-gray-mid:  #6b6b78;
+    --text-primary:    #1a1a2e;
+    --text-secondary:  #3d3d52;
+    --bg-page:         #1e2452;
+    --bg-white:        #ffffff;
+    --border-light:    #e0e2ee;
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --focus-ring: 0 0 0 3px #4691CE;
+    --font: Arial, Helvetica, sans-serif;
+  }
+
+  html { font-size: 16px; }
+
+  body {
+    font-family: var(--font);
+    background: var(--bg-page);
+    color: var(--text-primary);
+    line-height: 1.7;
+    padding: 2rem 1rem 4rem;
+    font-size: 1rem;
+  }
+
+  .skip-link {
+    position: absolute;
+    top: -100%;
+    left: 1rem;
+    background: var(--brand-violet);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    font-size: 1rem;
+    font-family: var(--font);
+    text-decoration: none;
+    z-index: 9999;
+    transition: top 0.1s;
+  }
+  .skip-link:focus { top: 0; }
+
+  .page-wrap { max-width: 760px; margin: 0 auto; }
+
+  .page-header { margin-bottom: 1.75rem; }
+  .page-header h1 {
+    font-family: var(--font);
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 0.3rem;
+    text-transform: uppercase;
+  }
+  .page-header .subtitle {
+    font-size: 1rem;
+    color: #c8cfe8;
+    font-style: italic;
+  }
+
+  .intro-note {
+    background: var(--brand-violet-lt);
+    border: 1.5px solid var(--brand-violet);
+    border-radius: var(--radius-md);
+    padding: 0.85rem 1rem;
+    font-size: 1rem;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+  }
+  .intro-note svg { flex-shrink: 0; margin-top: 3px; color: var(--brand-violet); }
+
+  .notice {
+    background: var(--brand-orange-lt);
+    border: 1.5px solid #f5c06a;
+    border-radius: var(--radius-md);
+    padding: 0.85rem 1rem;
+    font-size: 1rem;
+    font-family: var(--font);
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+  }
+  .notice svg { flex-shrink: 0; margin-top: 3px; color: #b36800; }
+
+  .progress-wrap {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.75rem;
+  }
+  .progress-meta { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.5rem; }
+  .progress-meta .prog-label { font-size: 1rem; color: var(--text-secondary); }
+  .progress-meta .prog-pct { font-size: 1rem; font-weight: 700; color: var(--brand-violet); }
+  .progress-track {
+    height: 12px;
+    background: var(--brand-violet-lt);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--brand-violet);
+    border-radius: 10px;
+    transition: width 0.35s ease;
+  }
+
+  .toolbar { display: flex; gap: 0.6rem; margin-bottom: 1.75rem; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-family: var(--font);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+    border: 1.5px solid #8892b0;
+    background: var(--bg-white);
+    color: var(--text-primary);
+    text-decoration: none;
+  }
+  .btn:hover { background: var(--brand-gray-lt); border-color: var(--brand-gray-mid); }
+  .btn:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+  .btn-primary { background: #0A713A; color: #ffffff; border-color: #054a25; }
+  .btn-primary:hover { background: #054a25; }
+
+  .week-hdr {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 0.9rem;
+    border-radius: var(--radius-md);
+    margin: 2rem 0 0.5rem;
+    font-family: var(--font);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .week-hdr .week-dates {
+    margin-left: auto;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .wk-violet { background: var(--brand-violet-lt); color: var(--brand-violet); border-left: 4px solid var(--brand-violet); }
+  .wk-blue   { background: var(--brand-blue-lt);   color: #1a4f80;             border-left: 4px solid var(--brand-blue); }
+  .wk-green  { background: var(--brand-green-lt);  color: #054a25;             border-left: 4px solid var(--brand-green); }
+  .wk-exam   { background: var(--brand-orange-lt); color: var(--brand-violet); border-left: 4px solid #FF9F1C; }
+  .wk-final  { background: var(--brand-yellow-lt); color: var(--brand-violet); border-left: 4px solid #b8c000; }
+  .wk-break  { background: var(--brand-green-lt);  color: #054a25;             border-left: 4px solid var(--brand-green); }
+
+  .week-card {
+    background: var(--bg-white);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.5rem;
+    transition: opacity 0.2s;
+  }
+  .week-card.completed { opacity: 0.52; }
+
+  .week-title-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding-bottom: 0.75rem;
+  }
+  .week-card.collapsed .week-title-row { padding-bottom: 0; }
+  .week-title-row input[type="checkbox"] {
+    width: 18px; height: 18px; flex-shrink: 0; margin-top: 3px;
+    accent-color: var(--brand-violet); cursor: pointer;
+  }
+  .week-title-row input[type="checkbox"]:focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 2px; }
+  .week-title-text { font-size: 1rem; font-weight: 700; color: var(--text-primary); line-height: 1.4; cursor: pointer; }
+  .week-card.completed .week-title-text { text-decoration: line-through; }
+
+  .task-list { list-style: none; padding-left: 1.7rem; }
+  .task-list li { margin-bottom: 0.35rem; }
+  .task-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 1rem;
+    font-family: var(--font);
+    color: var(--text-secondary);
+    cursor: pointer;
+    line-height: 1.6;
+  }
+  .task-list label.done { text-decoration: line-through; opacity: 0.6; }
+  .task-list input[type="checkbox"] {
+    width: 15px; height: 15px; flex-shrink: 0; margin-top: 3px;
+    accent-color: var(--brand-violet); cursor: pointer;
+  }
+  .task-list input[type="checkbox"]:focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 2px; }
+
+  .due {
+    display: inline-block;
+    font-size: 1rem;
+    font-weight: 900;
+    text-decoration: underline;
+    color: #1a4f80;
+    background: var(--brand-blue-lt);
+    padding: 1px 8px;
+    border-radius: 12px;
+    margin-left: 4px;
+    white-space: nowrap;
+  }
+  .due-exam {
+    display: inline-block;
+    font-size: 1rem;
+    font-weight: 900;
+    text-decoration: underline;
+    color: var(--brand-violet);
+    background: var(--brand-orange-lt);
+    padding: 1px 8px;
+    border-radius: 12px;
+    margin-left: 4px;
+    white-space: nowrap;
+  }
+  .due-warn {
+    display: inline-block;
+    font-size: 1rem;
+    font-weight: 900;
+    text-decoration: underline;
+    color: #7a1a1a;
+    background: #fde8e8;
+    padding: 1px 8px;
+    border-radius: 12px;
+    margin-left: 4px;
+    white-space: nowrap;
+  }
+
+  .task-section-label {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding-left: 1.7rem;
+    margin: 0.65rem 0 0.35rem;
+  }
+
+  .week-card-body {
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+    max-height: 3000px;
+    opacity: 1;
+  }
+  .week-card.collapsed .week-card-body { max-height: 0; opacity: 0; }
+
+  .week-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 2px 4px;
+    margin-left: auto;
+    color: var(--brand-gray-mid);
+    display: flex;
+    align-items: center;
+    border-radius: var(--radius-sm);
+    flex-shrink: 0;
+    transition: color 0.15s;
+  }
+  .week-toggle:hover { color: var(--brand-violet); }
+  .week-toggle:focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 2px; }
+  .week-toggle svg { transition: transform 0.3s ease; }
+  .week-card.collapsed .week-toggle svg { transform: rotate(-90deg); }
+
+  .final-notice {
+    margin-top: 2rem;
+    font-size: 1rem;
+    font-family: var(--font);
+    color: var(--text-secondary);
+    padding: 0.75rem 1rem;
+    border-left: 4px solid var(--brand-violet);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    background: var(--bg-white);
+  }
+  .final-notice strong { color: var(--text-primary); }
+
+  *:focus { outline: 3px solid var(--brand-blue); outline-offset: 2px; }
+  *:focus:not(:focus-visible) { outline: none; }
+
+  @media print {
+    body { background: white; padding: 0.5rem; font-size: 12pt; font-family: Arial, Helvetica, sans-serif; }
+    .toolbar, .notice, .skip-link { display: none !important; }
+    .progress-wrap { display: none; }
+    .week-card { break-inside: avoid; border: 1px solid #ccc; }
+    .week-hdr { break-after: avoid; font-size: 12pt; }
+    .page-header h1 { font-size: 16pt; color: #262D68; }
+    .page-header .subtitle { color: #3d3d52; }
+    .week-title-text, .task-list label, .final-notice { font-size: 12pt; }
+    .due, .due-exam, .due-warn { font-size: 12pt; border: 1px solid #ccc; }
+    a { text-decoration: none; color: inherit; }
+    .week-card.completed { opacity: 1; }
+    .week-card.completed .week-title-text { text-decoration: none; }
+    .task-list label.done { text-decoration: none; opacity: 1; }
+    .wk-violet, .wk-blue, .wk-green, .wk-exam, .wk-final, .wk-break { border-left-width: 4px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .intro-note { display: none; }
+  }
+
+  @media (max-width: 520px) { .week-hdr .week-dates { display: none; } }
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<div class="page-wrap">
+
+  <header class="page-header">
+    <h1>Principles of Financial Accounting</h1>
+    <p class="subtitle">Student Checklist &ndash; UT Tyler Fall 2026 (16-Week Online)</p>
+  </header>
+
+  <div class="intro-note" role="note">
+    <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    <div>Please refer to the corresponding weekly module in Canvas and complete all items in the order they appear, from top to bottom. Modules are intentionally organized to support your learning progress throughout the course.</div>
+  </div>
+
+  <div class="notice" role="note">
+    <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    <div><strong>Your progress is saved automatically</strong> in this browser on this device. If you switch browsers, clear your browser data, or open this page on a different device, your checkmarks will not carry over. Use the same browser on the same device each time to keep your progress.</div>
+  </div>
+
+  <div class="progress-wrap" aria-label="Overall progress">
+    <div class="progress-meta">
+      <span class="prog-label" id="prog-label" aria-live="polite">0 of 16 weeks checked</span>
+      <span class="prog-pct" id="prog-pct" aria-hidden="true">0%</span>
+    </div>
+    <div class="progress-track" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-labelledby="prog-label" id="prog-bar">
+      <div class="progress-fill" id="prog-fill" style="width:0%"></div>
+    </div>
+  </div>
+
+  <div class="toolbar" role="group" aria-label="Checklist actions">
+    <button class="btn btn-primary" onclick="window.print()" aria-label="Print this checklist">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      Print checklist
+    </button>
+    <button class="btn" onclick="resetAll()" aria-label="Reset all checkboxes to unchecked">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.5"/></svg>
+      Reset all
+    </button>
+  </div>
+
+  <main id="main-content">
+
+    <!-- WEEK 1 -->
+    <div class="week-hdr wk-violet" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 1 <span class="week-dates">Aug 24&ndash;30</span>
+    </div>
+    <div class="week-card" id="card-w1" data-id="w1">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w1" class="week-check" aria-label="Mark Week 1 as complete">
+        <label for="chk-w1" class="week-title-text">Week 1 &ndash; Course Orientation, Discipline Literacy &amp; Chapter 1</label>
+        <button class="week-toggle" aria-label="Toggle week 1 tasks" aria-expanded="true" data-week="w1">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Course Setup</div>
+        <ul class="task-list" aria-label="Week 1 course setup tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Complete Course HQ Module Review <span class="due">due 8/26</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Complete Introduction Discussion <span class="due">due 8/26</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Set up Connect</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Complete Try Proctored Exam <span class="due">due 9/11</span></label></li>
+        </ul>
+        <div class="task-section-label">Discipline Literacy Module</div>
+        <ul class="task-list" aria-label="Week 1 discipline literacy tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Complete Discipline Literacy Reflection <span class="due">due 8/29</span></label></li>
+        </ul>
+        <div class="task-section-label">Chapter 1 &ndash; Introduction to Accounting</div>
+        <ul class="task-list" aria-label="Week 1 Chapter 1 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Watch Chapter 1 lecture or read Chapter 1</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Complete Chapter 1 Concept Check &amp; Reflection: The Account Sorter <span class="due">due 8/29</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w1"> Complete Chapter 1 Assignment in Connect <span class="due">due 8/29</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 2 -->
+    <div class="week-hdr wk-blue" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 2 <span class="week-dates">Aug 31&ndash;Sep 6</span>
+    </div>
+    <div class="week-card" id="card-w2" data-id="w2">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w2" class="week-check" aria-label="Mark Week 2 as complete">
+        <label for="chk-w2" class="week-title-text">Week 2 &ndash; Chapter 2</label>
+        <button class="week-toggle" aria-label="Toggle week 2 tasks" aria-expanded="true" data-week="w2">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 2 &ndash; Journal Entries, General Ledger &amp; Trial Balance</div>
+        <ul class="task-list" aria-label="Week 2 Chapter 2 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w2"> Watch Chapter 2 lecture or read Chapter 2</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w2"> Complete Chapter 2 Concept Check &amp; Reflection: The Decoder <span class="due">due 9/5</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w2"> Complete Chapter 2 Assignment in Connect <span class="due">due 9/5</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 3 -->
+    <div class="week-hdr wk-green" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 3 <span class="week-dates">Sep 7&ndash;13</span>
+    </div>
+    <div class="week-card" id="card-w3" data-id="w3">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w3" class="week-check" aria-label="Mark Week 3 as complete">
+        <label for="chk-w3" class="week-title-text">Week 3 &ndash; Chapter 3</label>
+        <button class="week-toggle" aria-label="Toggle week 3 tasks" aria-expanded="true" data-week="w3">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 3 &ndash; Adjusting Entries, Financial Statements &amp; Closing Entries</div>
+        <ul class="task-list" aria-label="Week 3 Chapter 3 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w3"> Watch Chapter 3 lecture or read Chapter 3</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w3"> Complete Chapter 3 Concept Check &amp; Reflection: The Timekeeper <span class="due">due 9/12</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w3"> Complete Chapter 3 Assignment in Connect <span class="due">due 9/12</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 4 -->
+    <div class="week-hdr wk-exam" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 4 <span class="week-dates">Sep 14&ndash;20</span>
+    </div>
+    <div class="week-card" id="card-w4" data-id="w4">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w4" class="week-check" aria-label="Mark Week 4 as complete">
+        <label for="chk-w4" class="week-title-text">Week 4 &ndash; Exam 1</label>
+        <button class="week-toggle" aria-label="Toggle week 4 tasks" aria-expanded="true" data-week="w4">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Exam 1 &ndash; Chapters 1&ndash;3</div>
+        <ul class="task-list" aria-label="Week 4 Exam 1 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w4"> Complete Concept Review: Operation Clean Sweep <span class="due">due 9/16</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w4"> Take Exam 1 <span class="due-exam">open 9/16&ndash;9/19</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 5 -->
+    <div class="week-hdr wk-violet" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 5 <span class="week-dates">Sep 21&ndash;27</span>
+    </div>
+    <div class="week-card" id="card-w5" data-id="w5">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w5" class="week-check" aria-label="Mark Week 5 as complete">
+        <label for="chk-w5" class="week-title-text">Week 5 &ndash; Chapter 4</label>
+        <button class="week-toggle" aria-label="Toggle week 5 tasks" aria-expanded="true" data-week="w5">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 4 &ndash; Cash, Internal Controls &amp; Cash Flow Statement</div>
+        <ul class="task-list" aria-label="Week 5 Chapter 4 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w5"> Watch Chapter 4 lecture or read Chapter 4</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w5"> Complete Chapter 4 Concept Check &amp; Reflection: The Risk Spotter <span class="due">due 9/26</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w5"> Complete Chapter 4 Assignment in Connect <span class="due">due 9/26</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 6 -->
+    <div class="week-hdr wk-blue" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 6 <span class="week-dates">Sep 28&ndash;Oct 4</span>
+    </div>
+    <div class="week-card" id="card-w6" data-id="w6">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w6" class="week-check" aria-label="Mark Week 6 as complete">
+        <label for="chk-w6" class="week-title-text">Week 6 &ndash; Chapter 5</label>
+        <button class="week-toggle" aria-label="Toggle week 6 tasks" aria-expanded="true" data-week="w6">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 5 &ndash; Accounts Receivable &amp; Sales</div>
+        <ul class="task-list" aria-label="Week 6 Chapter 5 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w6"> Watch Chapter 5 lecture or read Chapter 5</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w6"> Complete Chapter 5 Concept Check &amp; Reflection: The Collector <span class="due">due 10/3</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w6"> Complete Chapter 5 Assignment in Connect <span class="due">due 10/3</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 7 -->
+    <div class="week-hdr wk-green" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 7 <span class="week-dates">Oct 5&ndash;11</span>
+    </div>
+    <div class="week-card" id="card-w7" data-id="w7">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w7" class="week-check" aria-label="Mark Week 7 as complete">
+        <label for="chk-w7" class="week-title-text">Week 7 &ndash; Chapter 6</label>
+        <button class="week-toggle" aria-label="Toggle week 7 tasks" aria-expanded="true" data-week="w7">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 6 &ndash; Inventory &amp; Multi-Step Income Statement</div>
+        <ul class="task-list" aria-label="Week 7 Chapter 6 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w7"> Watch Chapter 6 lecture or read Chapter 6</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w7"> Complete Chapter 6 Concept Check &amp; Reflection: The Inventory Inspector <span class="due">due 10/10</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w7"> Complete Chapter 6 Assignment in Connect <span class="due">due 10/10</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 8 -->
+    <div class="week-hdr wk-violet" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 8 <span class="week-dates">Oct 12&ndash;18</span>
+    </div>
+    <div class="week-card" id="card-w8" data-id="w8">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w8" class="week-check" aria-label="Mark Week 8 as complete">
+        <label for="chk-w8" class="week-title-text">Week 8 &ndash; Chapter 7</label>
+        <button class="week-toggle" aria-label="Toggle week 8 tasks" aria-expanded="true" data-week="w8">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 7 &ndash; Fixed Assets, Intangible Assets &amp; Depreciation</div>
+        <ul class="task-list" aria-label="Week 8 Chapter 7 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w8"> Watch Chapter 7 lecture or read Chapter 7</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w8"> Complete Chapter 7 Concept Check &amp; Reflection: The Misconception Buster <span class="due">due 10/17</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w8"> Complete Chapter 7 Assignment in Connect <span class="due">due 10/17</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 9 -->
+    <div class="week-hdr wk-exam" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 9 <span class="week-dates">Oct 19&ndash;25</span>
+    </div>
+    <div class="week-card" id="card-w9" data-id="w9">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w9" class="week-check" aria-label="Mark Week 9 as complete">
+        <label for="chk-w9" class="week-title-text">Week 9 &ndash; Exam 2</label>
+        <button class="week-toggle" aria-label="Toggle week 9 tasks" aria-expanded="true" data-week="w9">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Exam 2 &ndash; Chapters 4&ndash;7</div>
+        <ul class="task-list" aria-label="Week 9 Exam 2 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w9"> Complete Concept Review: The Executive Suite <span class="due">due 10/21</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w9"> Take Exam 2 <span class="due-exam">open 10/21&ndash;10/24</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 10 -->
+    <div class="week-hdr wk-blue" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 10 <span class="week-dates">Oct 26&ndash;Nov 1</span>
+    </div>
+    <div class="week-card" id="card-w10" data-id="w10">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w10" class="week-check" aria-label="Mark Week 10 as complete">
+        <label for="chk-w10" class="week-title-text">Week 10 &ndash; Chapter 8</label>
+        <button class="week-toggle" aria-label="Toggle week 10 tasks" aria-expanded="true" data-week="w10">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 8 &ndash; Current Liabilities</div>
+        <ul class="task-list" aria-label="Week 10 Chapter 8 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w10"> Watch Chapter 8 lecture or read Chapter 8</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w10"> Complete Chapter 8 Concept Check &amp; Reflection: The Liability Wrangler <span class="due">due 10/31</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w10"> Complete Chapter 8 Assignment in Connect <span class="due">due 10/31</span></label></li>
+        </ul>
+        <div class="task-section-label" style="color:#7a1a1a;">&#9888;&#65039; Important Deadline</div>
+        <ul class="task-list" aria-label="Week 10 deadline reminder">
+          <li><label><input type="checkbox" class="task-check" data-parent="w10"> Last day to drop with a &ldquo;W&rdquo; <span class="due-warn">Oct 30 at 5:00 PM</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 11 -->
+    <div class="week-hdr wk-green" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 11 <span class="week-dates">Nov 2&ndash;8</span>
+    </div>
+    <div class="week-card" id="card-w11" data-id="w11">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w11" class="week-check" aria-label="Mark Week 11 as complete">
+        <label for="chk-w11" class="week-title-text">Week 11 &ndash; Chapter 9</label>
+        <button class="week-toggle" aria-label="Toggle week 11 tasks" aria-expanded="true" data-week="w11">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 9 &ndash; Long-Term Liabilities</div>
+        <ul class="task-list" aria-label="Week 11 Chapter 9 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w11"> Watch Chapter 9 lecture or read Chapter 9</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w11"> Complete Chapter 9 Concept Check &amp; Reflection: The Investor's Lens <span class="due">due 11/7</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w11"> Complete Chapter 9 Assignment in Connect <span class="due">due 11/7</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 12 -->
+    <div class="week-hdr wk-violet" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 12 <span class="week-dates">Nov 9&ndash;15</span>
+    </div>
+    <div class="week-card" id="card-w12" data-id="w12">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w12" class="week-check" aria-label="Mark Week 12 as complete">
+        <label for="chk-w12" class="week-title-text">Week 12 &ndash; Chapter 10</label>
+        <button class="week-toggle" aria-label="Toggle week 12 tasks" aria-expanded="true" data-week="w12">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 10 &ndash; Equity (Stocks &amp; Dividends)</div>
+        <ul class="task-list" aria-label="Week 12 Chapter 10 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w12"> Watch Chapter 10 lecture or read Chapter 10</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w12"> Complete Chapter 10 Concept Check &amp; Reflection: The Equity Enforcer <span class="due">due 11/14</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w12"> Complete Chapter 10 Assignment in Connect <span class="due">due 11/14</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 13 -->
+    <div class="week-hdr wk-blue" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 13 <span class="week-dates">Nov 16&ndash;22</span>
+    </div>
+    <div class="week-card" id="card-w13" data-id="w13">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w13" class="week-check" aria-label="Mark Week 13 as complete">
+        <label for="chk-w13" class="week-title-text">Week 13 &ndash; Chapter 11</label>
+        <button class="week-toggle" aria-label="Toggle week 13 tasks" aria-expanded="true" data-week="w13">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 11 &ndash; Cash Flow Statement</div>
+        <ul class="task-list" aria-label="Week 13 Chapter 11 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w13"> Watch Chapter 11 lecture or read Chapter 11</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w13"> Complete Chapter 11 Concept Check &amp; Reflection: The Cash Flow Detective <span class="due">due 11/21</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w13"> Complete Chapter 11 Assignment in Connect <span class="due">due 11/21</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 14 -->
+    <div class="week-hdr wk-break" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+      Week 14 <span class="week-dates">Nov 23&ndash;29</span>
+    </div>
+    <div class="week-card" id="card-w14" data-id="w14">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w14" class="week-check" aria-label="Mark Week 14 as complete">
+        <label for="chk-w14" class="week-title-text">Week 14 &ndash; Thanksgiving Break</label>
+        <button class="week-toggle" aria-label="Toggle week 14 tasks" aria-expanded="true" data-week="w14">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <ul class="task-list" aria-label="Week 14 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w14"> No planned assignments this week &ndash; rest up and come back ready for the final stretch!</label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 15 -->
+    <div class="week-hdr wk-exam" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Week 15 <span class="week-dates">Nov 30&ndash;Dec 6</span>
+    </div>
+    <div class="week-card" id="card-w15" data-id="w15">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w15" class="week-check" aria-label="Mark Week 15 as complete">
+        <label for="chk-w15" class="week-title-text">Week 15 &ndash; Chapter 12 &amp; Exam 3</label>
+        <button class="week-toggle" aria-label="Toggle week 15 tasks" aria-expanded="true" data-week="w15">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <div class="task-section-label">Chapter 12 &ndash; Financial Analysis</div>
+        <ul class="task-list" aria-label="Week 15 Chapter 12 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w15"> Watch Chapter 12 lecture or read Chapter 12</label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w15"> Complete Chapter 12 Assignment in Connect <span class="due">due 12/5</span></label></li>
+        </ul>
+        <div class="task-section-label">Exam 3 &ndash; Chapters 8&ndash;11</div>
+        <ul class="task-list" aria-label="Week 15 Exam 3 tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w15"> Complete Concept Review: The Evidence Room <span class="due">due 12/2</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w15"> Take Exam 3 <span class="due-exam">open 12/2&ndash;12/5</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- WEEK 16 -->
+    <div class="week-hdr wk-final" role="heading" aria-level="2">
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      Week 16 <span class="week-dates">Dec 7&ndash;10</span>
+    </div>
+    <div class="week-card" id="card-w16" data-id="w16">
+      <div class="week-title-row">
+        <input type="checkbox" id="chk-w16" class="week-check" aria-label="Mark Week 16 as complete">
+        <label for="chk-w16" class="week-title-text">Week 16 &ndash; Final Exam</label>
+        <button class="week-toggle" aria-label="Toggle week 16 tasks" aria-expanded="true" data-week="w16">
+          <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </div>
+      <div class="week-card-body">
+        <ul class="task-list" aria-label="Week 16 Final Exam tasks">
+          <li><label><input type="checkbox" class="task-check" data-parent="w16"> Complete Concept Review: The Settlement Table <span class="due">due 12/7</span></label></li>
+          <li><label><input type="checkbox" class="task-check" data-parent="w16"> Take Final Exam <span class="due-exam">open 12/7&ndash;12/10</span></label></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="final-notice" role="note">
+      <strong>Reminder:</strong> The Final Exam window closes Dec 10. Plan ahead and do not wait until the last day.
+    </div>
+
+  </main>
+</div>
+
+<script>
+  var STORE_KEY = 'acct_checklist_uttyler_fall2026';
+
+  function saveState() {
+    var state = {};
+    document.querySelectorAll('input[type="checkbox"]').forEach(function(cb, i) {
+      var key = cb.id || cb.getAttribute('data-key') || ('cb_' + i);
+      if (!cb.id && !cb.getAttribute('data-key')) cb.setAttribute('data-key', key);
+      state[key] = cb.checked;
+    });
+    document.querySelectorAll('.week-card').forEach(function(card) {
+      state['collapse_' + card.dataset.id] = card.classList.contains('collapsed');
+    });
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch(e) {}
+  }
+
+  function loadState() {
+    var raw;
+    try { raw = localStorage.getItem(STORE_KEY); } catch(e) {}
+    if (!raw) return;
+    var state = {};
+    try { state = JSON.parse(raw); } catch(e) { return; }
+    document.querySelectorAll('input[type="checkbox"]').forEach(function(cb, i) {
+      var key = cb.id || cb.getAttribute('data-key') || ('cb_' + i);
+      if (!cb.id && !cb.getAttribute('data-key')) cb.setAttribute('data-key', key);
+      if (state[key] !== undefined) { cb.checked = state[key]; if (cb.checked) applyVisual(cb); }
+    });
+    document.querySelectorAll('.week-card').forEach(function(card) {
+      if (state['collapse_' + card.dataset.id] === true) collapseCard(card);
+    });
+    updateProgress();
+  }
+
+  function collapseCard(card) {
+    card.classList.add('collapsed');
+    var btn = card.querySelector('.week-toggle');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+  function expandCard(card) {
+    card.classList.remove('collapsed');
+    var btn = card.querySelector('.week-toggle');
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+  function toggleCard(card) {
+    card.classList.contains('collapsed') ? expandCard(card) : collapseCard(card);
+    saveState();
+  }
+
+  function checkAutoCollapse(card) {
+    var tasks = card.querySelectorAll('.task-check');
+    if (!tasks.length) return;
+    if (Array.from(tasks).every(function(t) { return t.checked; })) {
+      setTimeout(function() { collapseCard(card); saveState(); }, 600);
+    }
+  }
+
+  function applyVisual(cb) {
+    if (cb.classList.contains('week-check')) {
+      var card = cb.closest('.week-card');
+      if (card) { cb.checked ? card.classList.add('completed') : card.classList.remove('completed'); }
+    }
+    if (cb.classList.contains('task-check')) {
+      var lbl = cb.closest('label');
+      if (lbl) { cb.checked ? lbl.classList.add('done') : lbl.classList.remove('done'); }
+      var card = cb.closest('.week-card');
+      if (card && cb.checked) checkAutoCollapse(card);
+    }
+  }
+
+  function updateProgress() {
+    var all = document.querySelectorAll('.week-check');
+    var checked = document.querySelectorAll('.week-check:checked').length;
+    var pct = all.length ? Math.round((checked / all.length) * 100) : 0;
+    document.getElementById('prog-label').textContent = checked + ' of ' + all.length + ' weeks checked';
+    document.getElementById('prog-pct').textContent = pct + '%';
+    document.getElementById('prog-fill').style.width = pct + '%';
+    document.getElementById('prog-bar').setAttribute('aria-valuenow', pct);
+  }
+
+  document.querySelectorAll('input[type="checkbox"]').forEach(function(cb) {
+    cb.addEventListener('change', function() { applyVisual(this); updateProgress(); saveState(); });
+  });
+  document.querySelectorAll('.week-toggle').forEach(function(btn) {
+    btn.addEventListener('click', function() { toggleCard(this.closest('.week-card')); });
+  });
+  document.querySelectorAll('.week-title-text').forEach(function(t) {
+    t.addEventListener('click', function() { toggleCard(this.closest('.week-card')); });
+  });
+
+  function resetAll() {
+    if (!confirm('Reset all checkboxes? This cannot be undone.')) return;
+    document.querySelectorAll('input[type="checkbox"]').forEach(function(cb) { cb.checked = false; applyVisual(cb); });
+    document.querySelectorAll('.week-card').forEach(function(card) { expandCard(card); });
+    updateProgress();
+    saveState();
+  }
+
+  loadState();
+</script>
+</body>
+</html>
